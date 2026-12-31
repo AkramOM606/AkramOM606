@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 76" width="840" height="76" role="img">
+  <style>
+    @keyframes crtDivRoll { 0% { transform: translateY(-22px); opacity: 0; } 14%,86% { opacity: 0.9; } 100% { transform: translateY(72px); opacity: 0; } }
+    @keyframes crtHum { 0%,100% { opacity: 0.99; } 50% { opacity: 0.93; } }
+    .crt-roll { animation: crtDivRoll 5.0s linear infinite; }
+    .crt-hum { animation: crtHum 4.6s infinite; }
+  </style>
+  <defs>
+    <clipPath id="divClip"><rect x="92" y="8" width="656" height="60"/></clipPath>
+    <pattern id="hzD01" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="16" fill="#c4b550" fill-opacity="0.76"/>
+      <rect x="8" width="8" height="16" fill="#1b2117"/>
+    </pattern>
+    <pattern id="crtDivPat" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1.2" fill="#000000" fill-opacity="0.24"/>
+      <rect y="2" width="4" height="0.5" fill="#86efac" fill-opacity="0.03"/>
+    </pattern>
+    <linearGradient id="crtDivG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#86efac" stop-opacity="0"/>
+      <stop offset="70%" stop-color="#86efac" stop-opacity="0.14"/>
+      <stop offset="94%" stop-color="#bef264" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#86efac" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="divGlow" x="-15%" y="-40%" width="130%" height="180%">
+      <feGaussianBlur stdDeviation="1.4" result="dg"/>
+      <feMerge><feMergeNode in="dg"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect x="0" y="0" width="840" height="76" fill="#4c5844"/>
+  <path d="M 0 76 L 0 0 L 840 0" fill="none" stroke="#889180" stroke-width="2"/>
+  <path d="M 840 0 L 840 76 L 0 76" fill="none" stroke="#282e22" stroke-width="2"/>
+  <rect x="8" y="8" width="76" height="60" fill="url(#hzD01)" stroke="#23291e" stroke-width="1.2"/>
+  <rect x="756" y="8" width="76" height="60" fill="url(#hzD01)" stroke="#23291e" stroke-width="1.2"/>
+  <rect x="92" y="8" width="656" height="60" fill="#131911"/>
+  <path d="M 92 68 L 92 8 L 748 8" fill="none" stroke="#22281d" stroke-width="1.5"/>
+  <path d="M 748 8 L 748 68 L 92 68" fill="none" stroke="#6d7a64" stroke-width="1.5"/>
+  <g class="crt-hum">
+    <text x="420" y="33" text-anchor="middle" fill="#ffb000" font-size="14" font-weight="800" letter-spacing="3" font-family="ui-monospace,Consolas,monospace" filter="url(#divGlow)">λ  ENGINEERING PASSIONS</text>
+    <text x="420" y="55" text-anchor="middle" fill="#d7e4d3" font-size="12" font-family="ui-monospace,Consolas,monospace">OM606 Diesel &amp; Turbocharging  ·  Aerospace Propulsion  ·  CPU Silicon Calibration</text>
+  </g>
+  <g clip-path="url(#divClip)">
+    <rect x="92" y="8" width="656" height="60" fill="url(#crtDivPat)"/>
+    <rect class="crt-roll" x="92" y="8" width="656" height="22" fill="url(#crtDivG)"/>
+  </g>
+</svg>

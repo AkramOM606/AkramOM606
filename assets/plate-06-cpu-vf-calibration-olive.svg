@@ -3,10 +3,8 @@
     
     @keyframes crtCpuRoll { 0% { transform: translateY(-42px); opacity: 0; } 10% { opacity: 0.9; } 90% { opacity: 0.9; } 100% { transform: translateY(250px); opacity: 0; } }
     @keyframes crtHum { 0%,100% { opacity: 0.99; } 48% { opacity: 1.0; } 50% { opacity: 0.92; } 52% { opacity: 0.99; } }
-    @keyframes stabBlink { 0%,100% { opacity: 1; } 50% { opacity: 0.25; } }
     .crt-roll { animation: crtCpuRoll 5.4s linear infinite; }
     .crt-hum { animation: crtHum 4.5s infinite; }
-    .stab-led { animation: stabBlink 1.8s ease-in-out infinite; }
   
   </style>
   <rect x="0" y="0" width="840" height="288" fill="#4c5844"/>
@@ -91,22 +89,16 @@
     <text x="572" y="64" fill="#c4b550" font-size="12.5" font-weight="800" font-family="ui-monospace,Consolas,monospace">CPU UV / OC TELEMETRY</text>
     <line x1="572" y1="104" x2="812" y2="104" stroke="#283124" stroke-width="1"/>
       <text x="572" y="96" fill="#9aa894" font-size="12" font-family="ui-monospace,Consolas,monospace">PEAK V/F</text>
-      
       <text x="812" y="96" text-anchor="end" fill="#ffb000" font-size="12" font-weight="700" font-family="ui-monospace,Consolas,monospace">5.60 GHz @ 1.24 V</text><line x1="572" y1="132" x2="812" y2="132" stroke="#283124" stroke-width="1"/>
       <text x="572" y="124" fill="#9aa894" font-size="12" font-family="ui-monospace,Consolas,monospace">ALL-CORE</text>
-      
       <text x="812" y="124" text-anchor="end" fill="#86efac" font-size="12" font-weight="700" font-family="ui-monospace,Consolas,monospace">5.20 GHz @ 1.14 V</text><line x1="572" y1="160" x2="812" y2="160" stroke="#283124" stroke-width="1"/>
       <text x="572" y="152" fill="#9aa894" font-size="12" font-family="ui-monospace,Consolas,monospace">CORE OFFSET</text>
-      
       <text x="812" y="152" text-anchor="end" fill="#7dd3fc" font-size="12" font-weight="700" font-family="ui-monospace,Consolas,monospace">-135 mV Adaptive</text><line x1="572" y1="188" x2="812" y2="188" stroke="#283124" stroke-width="1"/>
       <text x="572" y="180" fill="#9aa894" font-size="12" font-family="ui-monospace,Consolas,monospace">CACHE OFFSET</text>
-      
       <text x="812" y="180" text-anchor="end" fill="#7dd3fc" font-size="12" font-weight="700" font-family="ui-monospace,Consolas,monospace">-120 mV Ring</text><line x1="572" y1="216" x2="812" y2="216" stroke="#283124" stroke-width="1"/>
       <text x="572" y="208" fill="#9aa894" font-size="12" font-family="ui-monospace,Consolas,monospace">THERMAL Δ</text>
-      
       <text x="812" y="208" text-anchor="end" fill="#e2e8dc" font-size="12" font-weight="700" font-family="ui-monospace,Consolas,monospace">-32 W · -13°C Pkg</text><line x1="572" y1="244" x2="812" y2="244" stroke="#283124" stroke-width="1"/>
       <text x="572" y="236" fill="#9aa894" font-size="12" font-family="ui-monospace,Consolas,monospace">STABILITY</text>
-      <circle class="stab-led" cx="668" cy="232" r="3.5" fill="#22c55e"/>
       <text x="812" y="236" text-anchor="end" fill="#86efac" font-size="12" font-weight="700" font-family="ui-monospace,Consolas,monospace">0 WHEA · 0 PROCHOT</text>
   </g>
   <g clip-path="url(#cpuRightClip)">

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/akramom606-hero-pixel-lab.svg" alt="Akram ADRANE — Artificial Intelligence Engineer" width="100%" />
+  <img src="./assets/akramom606-hero-pixel-lab.svg" alt="Akram ADRANE — AI Engineer" width="100%" />
 </p>
 
 <p align="center">
@@ -19,10 +19,8 @@
   <img src="./assets/core-stack-olive.svg" alt="Technical Stack" width="100%" />
 </p>
 
----
-
 <p align="center">
-  <sub><strong>ENGINEERING PASSIONS</strong> · OM606 Diesel &amp; Turbocharging · Aerospace Propulsion · CPU Silicon Calibration</sub>
+  <img src="./assets/section-engineering-passions-olive.svg" alt="Engineering Passions — OM606 Diesel &amp; Turbocharging, Aerospace Propulsion, CPU Silicon Calibration" width="100%" />
 </p>
 
 <p align="center">

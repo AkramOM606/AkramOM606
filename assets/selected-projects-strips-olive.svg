@@ -4,10 +4,8 @@
     @keyframes crtProjRoll { 0% { transform: translateY(-48px); opacity: 0; } 8% { opacity: 0.92; } 90% { opacity: 0.92; } 100% { transform: translateY(468px); opacity: 0; } }
     @keyframes crtHum { 0%,100% { opacity: 0.98; } 48% { opacity: 1.0; } 50% { opacity: 0.92; } 52% { opacity: 0.99; } }
     @keyframes rowPulse { 0%,100% { opacity: 0.55; } 50% { opacity: 1; } }
-    @keyframes privDot { 0%,100% { opacity: 1; } 50% { opacity: 0.22; } }
     .crt-proj-roll { animation: crtProjRoll 6.6s linear infinite; }
     .crt-hum { animation: crtHum 4.8s infinite; }
-    .priv-led { animation: privDot 1.5s ease-in-out infinite; }
   
   </style>
   <rect x="0" y="0" width="840" height="498" fill="#4c5844"/>
@@ -52,8 +50,7 @@
         <rect x="14" y="118" width="812" height="64" fill="url(#xh)"/>
       </g>
       <rect x="330" y="134" width="180" height="32" rx="3" fill="#0f140d" fill-opacity="0.96" stroke="#ff8c24" stroke-width="1.8" filter="url(#privGlow)"/>
-      <circle class="priv-led" cx="352" cy="150" r="4" fill="#ff9429"/>
-      <text x="428" y="155" text-anchor="middle" fill="#ffb040" font-size="14" font-weight="800" letter-spacing="3.5" font-family="ui-monospace,Consolas,monospace">PRIVATE</text><rect x="12" y="190" width="816" height="68" fill="#151b13"/>
+      <text x="420" y="155" text-anchor="middle" fill="#ffb040" font-size="14" font-weight="800" letter-spacing="3.5" font-family="ui-monospace,Consolas,monospace">PRIVATE</text><rect x="12" y="190" width="816" height="68" fill="#151b13"/>
   <path d="M 12 258 L 12 190 L 828 190" fill="none" stroke="#22281d" stroke-width="1.5"/>
   <path d="M 828 190 L 828 258 L 12 258" fill="none" stroke="#6d7a64" stroke-width="1.5"/><rect x="14" y="192" width="4" height="64" fill="#c4b550" style="animation:rowPulse 3.6s ease-in-out 1.30s infinite"/><text x="32" y="217" fill="#f2f6ef" font-size="15" font-weight="800" font-family="system-ui,-apple-system,Segoe UI,sans-serif">Chatbot From Scratch</text><text x="318" y="216" fill="#c4b550" font-size="12" font-weight="700" font-family="ui-monospace,Consolas,monospace">NLP · DEEP LEARNING</text><text x="32" y="241" fill="#b4c0ac" font-size="12" font-family="system-ui,-apple-system,Segoe UI,sans-serif">Retrieval &amp; Seq2Seq conversational dialogue engines built in PyTorch.</text><rect x="652" y="201" width="164" height="22" rx="2" fill="#21291d" stroke="#424e3b" stroke-width="1"/><text x="806" y="216" text-anchor="end" fill="#e8ede4" font-size="12" font-family="ui-monospace,Consolas,monospace">Seq2Seq + Retrieval</text><text x="814" y="241" text-anchor="end" fill="#c4b550" font-size="12" font-family="ui-monospace,Consolas,monospace">[PyTorch · NumPy · Scikit-Learn]</text><rect x="12" y="264" width="816" height="68" fill="#151b13"/>
   <path d="M 12 332 L 12 264 L 828 264" fill="none" stroke="#22281d" stroke-width="1.5"/>
